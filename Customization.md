@@ -1,1 +1,1 @@
-TBD
+Hashbrown utilizes separated font and Qt CSS files for it's appearance, these files are directly customizable and can be changed however you'd like.
